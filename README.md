@@ -106,4 +106,4 @@ New `agy` sessions pick up the config automatically. For already-running session
 
 ## License
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`, source-available — excludes Anthropic, PBC, its affiliates, crawlers, and Claude models; reserves TDM rights under EU Directive 2019/790 Art. 4(3)). Prior commits and releases under MIT retain their original MIT rights.
